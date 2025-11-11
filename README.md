@@ -111,12 +111,14 @@ src/
 ## 📝 Özellikler
 
 ### Authentication
+
 - Firebase Authentication ile güvenli giriş
 - Email/Password authentication
 - Kullanıcı kayıt sistemi
 - Otomatik session yönetimi
 
 ### Veri Yönetimi
+
 - Firebase Firestore ile gerçek zamanlı veri
 - Kullanıcı profil yönetimi
 - Rol tabanlı erişim kontrolü
@@ -133,3 +135,4 @@ src/
 ## 📄 Lisans
 
 MIT
+.
